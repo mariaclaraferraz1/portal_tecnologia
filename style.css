@@ -1,0 +1,94 @@
+body{
+  font-family: cursive;
+  background-color: rgb(245, 220, 244);
+  border-radius: 10px;
+}
+h1 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #ff00e1;
+  font-size: 2.2em;
+  text-align: left;
+}
+
+h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #ff00e1;
+  background-color:  rgb(243, 164, 222);
+  border-radius: 5px;
+  box-shadow: 0 6px 15px rgba(135, 74, 131, 0.15);
+}
+
+.banner {
+  width: 55%;
+  height: 15vh;
+  background-color: white;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  display: inline-block;
+  padding: 10px 20px;
+  box-shadow: 0 6px 15px rgba(135, 74, 131, 0.15);
+}
+
+h2 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #ff00e1;
+  background-color: rgb(243, 164, 222);
+}
+
+li {
+  font-family: cursive;
+}
+a {
+  color: #ff00e1;
+}
+
+.destaques {
+  list-style: none;
+  padding: 0;
+}
+
+.destaques li {
+  margin-bottom: 10px;
+}
+
+.destaques a {
+  display: block;
+  text-decoration: none;
+  background: rgb(216, 112, 190);
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.destaques a:hover {
+  background: rgb(255, 105, 198);
+  transform: scale(1.05);
+}
+
+figure {
+ image-orientation: from-image;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background: rgb(216, 112, 190);
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: rgb(255, 105, 198);
+  transform: scale(1.05);
+}
